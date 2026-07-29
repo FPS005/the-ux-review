@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[**👉 Visit Live Demo Here**](https://fps005.github.io/the-ux-review/)
+[**👉 Visit Live Demo Here**](https://mahmoudAboElmagd005.github.io/the-ux-review/)
 
 </div>
 
@@ -67,4 +67,4 @@ The website presents articles, trending topics, categories, authors, community c
 1. **Clone the repository:**
 
 ```text
-https://github.com/FPS005/the-ux-review.git
+https://github.com/mahmoudAboElmagd005/the-ux-review.git
